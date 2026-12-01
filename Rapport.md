@@ -1,9 +1,9 @@
 # Compte Rendu TP Jukebox
 
 ## Groupe
-- Nom Prénom
-- Nom Prénom
-- Nom Prénom (optionnel)
+- ROUSSET Thomas
+- AVON Ismaël
+- LECONTE--BARRAL Anaëlle
 
 ## Choix de conception et de réalisation
 
